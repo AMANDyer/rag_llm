@@ -1,21 +1,3 @@
-# ============================================================
-# FILE: documents.py
-# PURPOSE: This file holds all the "knowledge" your RAG system
-#          will search through when answering questions.
-#
-# In a real project, you might load this from:
-#   - PDF files       → PyPDFLoader
-#   - Web pages       → WebBaseLoader
-#   - CSV/Excel       → CSVLoader
-#   - Databases       → SQLDatabaseLoader
-#
-# For this tutorial, we hardcode the text directly.
-# ============================================================
-
-# Each string below is one "document chunk".
-# Think of these as paragraphs from a textbook.
-# The RAG system will find the MOST RELEVANT chunks
-# for each question, and give them to Gemini as context.
 
 DOCUMENTS = [
     # ── Python Basics ─────────────────────────────────────

@@ -1,24 +1,3 @@
-# ============================================================
-# FILE: prompt.py
-# PURPOSE: Define the PROMPT TEMPLATE sent to Gemini.
-#
-# WHY DO WE NEED A CUSTOM PROMPT?
-#   Without a prompt template, the LLM just gets raw text
-#   and may ignore the context or make things up.
-#
-#   A good RAG prompt tells the model:
-#     1. "You are a helpful assistant."
-#     2. "Here are relevant facts I found for you." (context)
-#     3. "Answer ONLY based on these facts." (grounding instruction)
-#     4. "Here is the user's question." (the actual question)
-#
-# HOW DOES {context} AND {question} GET FILLED?
-#   LangChain automatically replaces:
-#     {context}  → the retrieved document chunks (joined as text)
-#     {question} → the user's actual question
-#   This happens inside the RAG chain (see rag_chain.py).
-# ============================================================
-
 from langchain.prompts import PromptTemplate
 
 

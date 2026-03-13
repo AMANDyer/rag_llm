@@ -1,15 +1,4 @@
-# ============================================================
-# FILE: inspect_rag.py
-# PURPOSE: A transparency tool — shows you EXACTLY what
-#          the RAG system is doing at each step.
-#
-# Run this to see:
-#   - What documents got retrieved for a question
-#   - What the final prompt to Gemini looks like
-#   - The raw answer from Gemini
-#
-# HOW TO RUN:  python inspect_rag.py
-# ============================================================
+
 
 from documents import DOCUMENTS
 from embedder import get_embedding_model

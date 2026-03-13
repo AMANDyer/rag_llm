@@ -1,37 +1,3 @@
-# ============================================================
-# FILE: rag_chain.py
-# PURPOSE: Wire all components together into a RAG pipeline.
-#
-# THE FULL FLOW:
-#
-#   User question: "What is RAG?"
-#         │
-#         ▼
-#   [Embedder] converts question → vector
-#         │
-#         ▼
-#   [FAISS] finds top-k most similar document vectors
-#         │
-#         ▼
-#   [Retrieved Docs] e.g. 3 text chunks about RAG
-#         │
-#         ▼
-#   [PromptTemplate] inserts docs as {context} + question as {question}
-#         │
-#         ▼
-#   [Gemini LLM] reads the prompt and generates an answer
-#         │
-#         ▼
-#   Final answer returned to user ✅
-#
-# LCEL (LangChain Expression Language):
-#   LangChain uses the | (pipe) operator to connect components.
-#   It works like Unix pipes:
-#       input → component_1 → component_2 → output
-#
-#   The chain below: retriever | prompt | llm | output_parser
-# ============================================================
-
 from langchain.schema.runnable import RunnablePassthrough
 from langchain.schema.output_parser import StrOutputParser
 

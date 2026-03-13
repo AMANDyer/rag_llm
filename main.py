@@ -1,14 +1,3 @@
-# ============================================================
-# FILE: main.py
-# PURPOSE: Entry point — assembles all components and runs
-#          the RAG chatbot in an interactive loop.
-#
-# HOW TO RUN:
-#   1. pip install -r requirements.txt
-#   2. Add your Gemini API key to .env
-#   3. python main.py
-# ============================================================
-
 from documents import DOCUMENTS
 from embedder import get_embedding_model
 from vector_store import build_vector_store, get_retriever
